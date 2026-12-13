@@ -1,0 +1,775 @@
+survey,task,state,endpoint,group,family_size,assessable,u_iid_ratio,w_iid_ratio,u_iid_status,w_iid_status,w_design_status,paired_evidence,weighting_status_change,design_status_change
+ACS,Employment,CT,FPR,female,45,True,0.9111660133166116,0.9476038578286016,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,CT,FPR,nonwhite,45,True,1.0169646610792458,1.0294477896880276,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,CT,FPR,Hispanic,45,True,0.9829253210025152,0.9263383769941778,within_tolerance,indeterminate,within_tolerance,False,True,True
+ACS,Employment,CT,FPR,young,45,True,2.807992653739214,3.533074273075861,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,CT,FPR,female and nonwhite,45,True,1.0908185433003623,1.0715422765031992,within_tolerance,indeterminate,within_tolerance,False,True,True
+ACS,Employment,CT,FPR,female and Hispanic,45,True,1.1353948327560108,1.0688240105584477,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,CT,FPR,female and young,45,True,2.488910002352643,2.92862371799269,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,CT,FPR,nonwhite and Hispanic,45,True,1.0033070026115924,0.936954162568568,within_tolerance,indeterminate,within_tolerance,False,True,True
+ACS,Employment,CT,FPR,nonwhite and young,45,True,2.5145859854984227,3.009892100825968,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,CT,FPR,Hispanic and young,45,True,2.692741527033301,2.9196293231976647,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,CT,FPR,female and nonwhite and Hispanic,45,True,1.167539069855018,1.088744397984716,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,CT,FPR,female and nonwhite and young,45,True,2.5956604511070744,2.822357977449064,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,CT,FPR,female and Hispanic and young,45,True,2.998854625719696,3.037909391858154,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,CT,FPR,nonwhite and Hispanic and young,45,True,2.7190610454058413,2.8640449018332865,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,CT,FPR,female and nonwhite and Hispanic and young,45,True,3.0193959832270623,2.989720863637728,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,CT,FNR,female,45,True,1.5187942059359685,1.4722688753353077,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,CT,FNR,nonwhite,45,True,1.005475025918266,1.0399290643431325,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,CT,FNR,Hispanic,45,True,0.9936337029820468,1.145005104372932,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,CT,FNR,young,45,True,0.7996631407218305,0.5864242038449871,indeterminate,beyond_tolerance,beyond_tolerance,True,True,False
+ACS,Employment,CT,FNR,female and nonwhite,45,True,1.2413305093253952,1.2439902289217122,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,CT,FNR,female and Hispanic,45,True,1.2169833907609118,1.342019605456138,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,CT,FNR,female and young,45,True,0.9894390846304632,0.6860417688905699,within_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Employment,CT,FNR,nonwhite and Hispanic,45,True,0.9940167840472628,1.204117968117858,within_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Employment,CT,FNR,nonwhite and young,45,True,0.9702242440070762,0.6847588706379504,within_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Employment,CT,FNR,Hispanic and young,45,True,0.8395527632287363,0.6328832545002633,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,CT,FNR,female and nonwhite and Hispanic,45,True,1.1633388646568876,1.349700149305996,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,CT,FNR,female and nonwhite and young,45,True,1.1118210039778669,0.7331982205232057,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,CT,FNR,female and Hispanic and young,45,True,1.0223693725629208,0.7143919683851663,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,CT,FNR,nonwhite and Hispanic and young,45,True,0.7899583794320637,0.6439252511615043,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,CT,FNR,female and nonwhite and Hispanic and young,45,True,0.843094275903972,0.6295749648684391,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,CT,FPR,female,45,True,0.7262539694216599,0.6648520556413843,indeterminate,beyond_tolerance,beyond_tolerance,False,True,False
+ACS,Income,CT,FPR,nonwhite,45,True,0.4592540916010482,0.4282564286965279,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,Hispanic,45,True,0.4055989557184457,0.4239322778607727,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,young,45,True,0.2782569591981498,0.290293909768959,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and nonwhite,45,True,0.4220586611129518,0.3706457444718674,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and Hispanic,45,True,0.3711804170869596,0.344717755414043,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and young,45,True,0.2900276232474614,0.2883630378707397,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,nonwhite and Hispanic,45,True,0.3731405688163751,0.3661850991610517,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,nonwhite and young,45,True,0.2107746167383468,0.217492810683041,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,Hispanic and young,45,True,0.2238960803015851,0.2646271818581209,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and nonwhite and Hispanic,45,True,0.3565267054468535,0.3165404586609514,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and nonwhite and young,45,True,0.2088622849761111,0.2184265299500497,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and Hispanic and young,45,True,0.2346545853553693,0.2436500481841268,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,nonwhite and Hispanic and young,45,True,0.2027484241750093,0.203122527232386,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FPR,female and nonwhite and Hispanic and young,45,True,0.2197040689456694,0.2196835060431143,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,female,45,True,1.4958080407727068,1.3601939782956858,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,CT,FNR,nonwhite,45,True,2.30937763102112,2.5166784087403724,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,Hispanic,45,True,2.4694190285389914,2.460411919272732,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,young,45,True,2.244833782569632,2.249736133203565,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,female and nonwhite,45,True,2.279326510163184,2.1855751026119865,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,female and Hispanic,45,True,2.452896469599328,2.164944442751709,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,female and young,45,True,2.136015744587798,2.100101298861736,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,nonwhite and Hispanic,45,True,2.6098316241467177,2.54092191641134,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,nonwhite and young,45,True,3.0234609209514427,2.8368432209604824,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,Hispanic and young,45,True,3.227353636901242,3.2493713920868648,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,female and nonwhite and Hispanic,45,True,2.630157539384846,2.35158626571919,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,female and nonwhite and young,45,True,2.967079003793502,2.743905473391174,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,CT,FNR,nonwhite and Hispanic and young,45,True,3.499268666024152,3.3593549047909983,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Mobility,CT,FPR,female,21,True,1.099261391873597,1.0461382786554354,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,CT,FPR,nonwhite,21,True,0.916814649108646,0.9901197170410844,within_tolerance,within_tolerance,within_tolerance,True,False,False
+ACS,Mobility,CT,FPR,Hispanic,21,True,0.9640151732199544,1.0286825551634873,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,CT,FPR,female and nonwhite,21,True,1.024793845660178,1.0095212450386517,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,CT,FPR,female and Hispanic,21,True,1.0679434263386716,1.065752238098445,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,CT,FPR,nonwhite and Hispanic,21,True,0.9636597222222222,1.0358328808616724,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,CT,FPR,female and nonwhite and Hispanic,21,True,1.055904562472238,1.0631755904340416,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,CT,FNR,female,21,True,0.5263693362486981,0.7412686470870729,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,CT,FNR,nonwhite,21,True,1.3924533712760443,0.8388056485673463,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Mobility,CT,FNR,Hispanic,21,True,0.7303542352643194,0.5697117844469495,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,CT,FNR,female and nonwhite,21,True,0.4840560520798853,0.4545367475511329,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,CT,FNR,female and Hispanic,21,True,0.3776690736858452,0.4645017399831643,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,CT,FNR,nonwhite and Hispanic,21,True,0.7878274694131471,0.6249323194754386,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,CT,FNR,female and nonwhite and Hispanic,21,True,0.2282879556991232,0.3870711170356107,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,female,45,True,0.5484518406201674,0.5676878532754575,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FPR,nonwhite,45,True,2.6297131177037905,2.8956823675078267,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FPR,Hispanic,45,True,2.34246051157433,2.4591275618853405,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FPR,young,45,True,0.4609418360393146,0.3649565003225564,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Public Coverage,CT,FPR,female and nonwhite,45,True,1.5634460173796447,1.5442980476292667,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,female and Hispanic,45,True,1.7288538455505753,1.6717361240239117,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,female and young,45,True,0.5545292210606612,0.4647597101458105,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FPR,nonwhite and Hispanic,45,True,2.6371162668522303,2.7053070903143848,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FPR,nonwhite and young,45,True,1.306661392099728,1.070639192743046,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,Hispanic and young,45,True,1.324870756363397,1.1503121563260503,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,female and nonwhite and Hispanic,45,True,1.985326393679062,1.9206575923697509,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,CT,FPR,female and nonwhite and young,45,True,1.1659942363112392,0.9723351600333552,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,female and Hispanic and young,45,True,1.1547105197445868,1.003501703695704,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,nonwhite and Hispanic and young,45,True,1.6360494737776683,1.4194063047388734,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FPR,female and nonwhite and Hispanic and young,45,True,1.4663677130044843,1.2773127308024803,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female,45,True,1.189892817304428,1.123012977974332,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,nonwhite,45,True,0.706392431469391,0.7429658306602595,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,CT,FNR,Hispanic,45,True,0.8077605209732044,0.7662645244702728,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,young,45,True,1.7651848575765905,1.7814816228082082,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FNR,female and nonwhite,45,True,0.8267079463364293,0.8050362063478541,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female and Hispanic,45,True,0.8929618034708523,0.8181617221491012,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female and young,45,True,1.5576827992822884,1.4834626097268946,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,CT,FNR,nonwhite and Hispanic,45,True,0.7437362313682415,0.721696742248527,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,nonwhite and young,45,True,1.1302009374232604,1.1886182170947772,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,Hispanic and young,45,True,1.205171518814721,1.1313772977587475,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female and nonwhite and Hispanic,45,True,0.8044531876468168,0.758036306733361,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female and nonwhite and young,45,True,1.1973914958392204,1.1407622307986736,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female and Hispanic and young,45,True,1.2992707704687183,1.1731221633362323,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,nonwhite and Hispanic and young,45,True,1.0860279985231245,1.0240309735227908,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,CT,FNR,female and nonwhite and Hispanic and young,45,True,1.1480410377287218,1.0591599887870171,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FPR,female,45,True,0.8837256262640224,0.9507899258376862,within_tolerance,within_tolerance,within_tolerance,True,False,False
+ACS,Employment,IN,FPR,nonwhite,45,True,0.9870878505964816,0.9890294176111736,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,IN,FPR,Hispanic,45,True,1.0489307167420192,0.9889343298208884,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,IN,FPR,young,45,True,4.041208124928783,4.618551049372375,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,IN,FPR,female and nonwhite,45,True,1.0906754665867064,1.0956396415850966,within_tolerance,indeterminate,within_tolerance,False,True,True
+ACS,Employment,IN,FPR,female and Hispanic,45,True,1.2270838975720988,1.1439944312576926,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FPR,female and young,45,True,3.512392378407524,3.667709895188422,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FPR,nonwhite and Hispanic,45,True,1.0832184606114077,1.0164812746019287,indeterminate,within_tolerance,within_tolerance,False,True,False
+ACS,Employment,IN,FPR,nonwhite and young,45,True,2.8414796728864555,3.2518294891639616,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,IN,FPR,Hispanic and young,45,True,2.869713618485016,3.028300022352323,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FPR,female and nonwhite and Hispanic,45,True,1.298242763141375,1.2122510167186171,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FPR,female and nonwhite and young,45,True,3.200708704602629,3.3058902335573874,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FPR,female and Hispanic and young,45,True,2.964981919448024,2.8913189960065844,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FPR,nonwhite and Hispanic and young,45,True,3.049132569424953,3.164354401497377,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FPR,female and nonwhite and Hispanic and young,45,True,3.308143178263156,3.138949770587189,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FNR,female,45,True,1.8450867488318248,1.825462004454692,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FNR,nonwhite,45,True,1.151205368727852,1.139791381666991,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,Hispanic,45,True,0.822946188869596,0.8835125454969212,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,young,45,True,0.4991791791246944,0.429393885178329,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,IN,FNR,female and nonwhite,45,True,1.5342614369495138,1.5357075983569668,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,IN,FNR,female and Hispanic,45,True,1.105513881424914,1.16154196554016,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,female and young,45,True,0.7650698588630994,0.6755456454767657,indeterminate,beyond_tolerance,beyond_tolerance,True,True,False
+ACS,Employment,IN,FNR,nonwhite and Hispanic,45,True,0.8331257430234013,0.9242534760394838,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,nonwhite and young,45,True,0.718449977676901,0.618755517808221,indeterminate,indeterminate,beyond_tolerance,False,False,True
+ACS,Employment,IN,FNR,Hispanic and young,45,True,0.5249430857583683,0.541098899457001,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Employment,IN,FNR,female and nonwhite and Hispanic,45,True,1.1389541691107228,1.2636756655814414,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,female and nonwhite and young,45,True,0.9765317710294248,0.8437626573136857,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,female and Hispanic and young,45,True,0.7604957512830438,0.7463307754686161,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,IN,FNR,nonwhite and Hispanic and young,45,True,0.4417263413339691,0.5062600305649387,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,IN,FNR,female and nonwhite and Hispanic and young,45,True,0.6457134347058066,0.7253622116008172,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,IN,FPR,female,45,True,0.3662903882040093,0.3668944490307345,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,nonwhite,45,True,0.659830907205896,0.6353652016926127,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,IN,FPR,Hispanic,45,True,0.4304144189353071,0.3975284479885076,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,young,45,True,0.2746588577355783,0.2781201873153018,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and nonwhite,45,True,0.4048673295497457,0.3465058937529598,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and Hispanic,45,True,0.1484440858068237,0.1310092401731628,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and young,45,True,0.1575239955087257,0.1640730612221962,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,nonwhite and Hispanic,45,True,0.4558357082419013,0.4368740493453763,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,nonwhite and young,45,True,0.2075487997281926,0.1798276666632177,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,Hispanic and young,45,True,0.1768887295969416,0.1285322663771111,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and nonwhite and Hispanic,45,True,0.1423311523343878,0.1512147476536466,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and nonwhite and young,45,True,0.0601072014890554,0.0341642122269894,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and Hispanic and young,45,True,0.036549067009141,0.0070894289062294,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Income,IN,FPR,nonwhite and Hispanic and young,45,True,0.1797924630741365,0.144279879402225,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FPR,female and nonwhite and Hispanic and young,45,True,0.0253066509439415,0.0028396339653256,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Income,IN,FNR,female,45,True,1.679012374325074,1.661770951473844,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,nonwhite,45,True,1.3027311323389754,1.3383298174861236,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,IN,FNR,Hispanic,45,True,1.7286171465475146,1.693401156317149,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,young,45,True,1.788069989110174,1.8059115619984465,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,female and nonwhite,45,True,1.6134806724305608,1.6263957002136191,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,female and Hispanic,45,True,2.047548683763849,2.012490512525868,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,female and young,45,True,1.945532547930924,1.9753991121750727,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,nonwhite and Hispanic,45,True,1.7448363502318451,1.6843545799641328,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,nonwhite and young,45,True,1.8550624037538763,1.8158154348534992,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,Hispanic and young,45,True,2.305704022622475,2.278239464737463,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,female and nonwhite and Hispanic,45,True,2.1803685184617114,2.07459633580713,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,female and nonwhite and young,45,True,2.0754258315450644,1.970495877984329,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,IN,FNR,nonwhite and Hispanic and young,45,True,2.400741748738733,2.3110605492789897,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Mobility,IN,FPR,female,21,True,1.11042045514994,1.0710753832723705,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,IN,FPR,nonwhite,21,True,0.9613466737030296,1.003469080776756,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,IN,FPR,Hispanic,21,True,1.047229326513214,1.0608511242124803,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,IN,FPR,female and nonwhite,21,True,1.0942443491081624,1.0422958241786906,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,IN,FPR,female and Hispanic,21,True,1.0675095639138152,1.0447600531970622,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,IN,FPR,nonwhite and Hispanic,21,True,1.072100876314645,1.0602250130955009,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,IN,FNR,female,21,True,0.6389324450959833,0.702244359793038,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,IN,FNR,nonwhite,21,True,1.5186328761996415,1.29955250601474,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,IN,FNR,Hispanic,21,True,0.919326293300502,0.8571796713094257,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,IN,FNR,female and nonwhite,21,True,1.1110890668462272,1.0239634070290484,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,IN,FNR,female and Hispanic,21,True,0.842863747786414,0.6811878503734428,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,IN,FNR,nonwhite and Hispanic,21,True,0.3993584535175029,0.5536906030643843,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,IN,FNR,female and nonwhite and Hispanic,21,True,0.3336103269283307,0.3815550032223891,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female,45,True,0.6470477486002681,0.7952257880283817,beyond_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Public Coverage,IN,FPR,nonwhite,45,True,1.7015497263846624,1.8618749870819096,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,IN,FPR,Hispanic,45,True,1.0080552984600288,0.920637217610341,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,young,45,True,0.4135546920993759,0.4869100909664564,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,IN,FPR,female and nonwhite,45,True,1.369271366255587,1.6228841909857818,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female and Hispanic,45,True,1.0075827644074908,0.9949976728477308,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female and young,45,True,0.5221868948000314,0.7174106721717919,beyond_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Public Coverage,IN,FPR,nonwhite and Hispanic,45,True,1.0635787596057784,0.9910081303492574,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,nonwhite and young,45,True,1.0067766244197738,1.2148735578045748,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,Hispanic and young,45,True,0.7227623304196495,0.6593765556830966,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female and nonwhite and Hispanic,45,True,1.0425876582086842,1.052852062242182,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female and nonwhite and young,45,True,1.0255142220829698,1.4098793065293724,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female and Hispanic and young,45,True,0.8124379562043796,0.8399104051150851,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,nonwhite and Hispanic and young,45,True,0.7096380359176947,0.6893926951744119,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FPR,female and nonwhite and Hispanic and young,45,True,0.7722900652646846,0.8490307930595175,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FNR,female,45,True,1.0690665214525237,1.0794065027355568,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,IN,FNR,nonwhite,45,True,0.9249647044257754,0.924923467403127,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,IN,FNR,Hispanic,45,True,1.2874789490931058,1.216575024590682,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FNR,young,45,True,1.7601313230370277,1.7102716835839316,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,IN,FNR,female and nonwhite,45,True,0.9677232344526426,0.9755101379370424,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,IN,FNR,female and Hispanic,45,True,1.2566487930848964,1.2166606730598593,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FNR,female and young,45,True,1.4827555854204368,1.4452632430097303,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,IN,FNR,nonwhite and Hispanic,45,True,1.2691554809843402,1.1875922664922274,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FNR,nonwhite and young,45,True,1.3539477557975623,1.2765541483016187,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,IN,FNR,Hispanic and young,45,True,1.4923378982914104,1.4141161133453275,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Public Coverage,IN,FNR,female and nonwhite and Hispanic,45,True,1.2242663379985512,1.2119810276269802,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FNR,female and nonwhite and young,45,True,1.31031851100116,1.2304015267843291,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,IN,FNR,female and Hispanic and young,45,True,1.4396157120066744,1.3938714397086247,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,IN,FNR,nonwhite and Hispanic and young,45,True,1.505074165977392,1.4110481309306466,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,IN,FNR,female and nonwhite and Hispanic and young,45,True,1.452449433656958,1.4046507782314677,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,MO,FPR,female,45,True,0.9395126572285668,0.9611675533430138,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,MO,FPR,nonwhite,45,True,0.9775298347230116,0.9828605480814384,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,MO,FPR,Hispanic,45,True,1.1341045569045998,1.0787414486145592,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FPR,young,45,True,3.595693229805098,4.292324172311635,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,MO,FPR,female and nonwhite,45,True,1.0455151501062352,1.021331730847424,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,MO,FPR,female and Hispanic,45,True,1.179512565897372,1.0845966184727809,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FPR,female and young,45,True,3.290797479156124,3.5374047779422764,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,MO,FPR,nonwhite and Hispanic,45,True,1.2149856267585906,1.113339255755598,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FPR,nonwhite and young,45,True,2.7143699113125868,3.208748285776701,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,MO,FPR,Hispanic and young,45,True,2.7516027570651995,2.9847822368573125,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,MO,FPR,female and nonwhite and Hispanic,45,True,1.254528472866049,1.1666912037317088,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FPR,female and nonwhite and young,45,True,3.088602029953598,3.299173622939375,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,MO,FPR,female and Hispanic and young,45,True,3.072423764458464,3.020387059336538,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,MO,FPR,nonwhite and Hispanic and young,45,True,2.9988902340597257,3.0113260617808617,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,MO,FPR,female and nonwhite and Hispanic and young,45,True,3.349414617738331,3.117735932021317,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,MO,FNR,female,45,True,1.6169849854770897,1.6027750400532952,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,MO,FNR,nonwhite,45,True,1.2428841028133242,1.1307376232833963,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,MO,FNR,Hispanic,45,True,0.9936574259407526,0.990258419715853,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,MO,FNR,young,45,True,0.440190940975977,0.3617381380193765,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,MO,FNR,female and nonwhite,45,True,1.518613715640733,1.3750109780357722,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,MO,FNR,female and Hispanic,45,True,1.190128009430683,1.125057380746396,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FNR,female and young,45,True,0.6144017622282156,0.5045661389555604,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,MO,FNR,nonwhite and Hispanic,45,True,1.0398618421755053,1.026597784445789,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FNR,nonwhite and young,45,True,0.7816048998235232,0.5904619944766872,indeterminate,beyond_tolerance,beyond_tolerance,True,True,False
+ACS,Employment,MO,FNR,Hispanic and young,45,True,0.611028288034521,0.5441151615692956,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FNR,female and nonwhite and Hispanic,45,True,1.21347970009671,1.103105206138377,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FNR,female and nonwhite and young,45,True,0.9551696752530512,0.6699424806772392,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,MO,FNR,female and Hispanic and young,45,True,0.7294679785239038,0.5924145385482028,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FNR,nonwhite and Hispanic and young,45,True,0.7189900881850657,0.6410958091636011,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,MO,FNR,female and nonwhite and Hispanic and young,45,True,0.843012001548587,0.6661052804807843,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,MO,FPR,female,45,True,0.448500052682545,0.4528725266080637,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,nonwhite,45,True,0.6674155196487696,0.631282717282884,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Income,MO,FPR,Hispanic,45,True,0.4853144670402616,0.4967253594332164,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,MO,FPR,young,45,True,0.3179958073785073,0.3196245491786123,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,female and nonwhite,45,True,0.481534686241519,0.4941062762363453,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,female and Hispanic,45,True,0.2508884104161621,0.2207051212107549,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,female and young,45,True,0.2128287595895465,0.2285663620385673,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,nonwhite and Hispanic,45,True,0.4340126632370399,0.3873744464388579,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,nonwhite and young,45,True,0.3748172068106645,0.4112301726483666,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,Hispanic and young,45,True,0.3272437042328987,0.3464561771676106,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Income,MO,FPR,female and nonwhite and Hispanic,45,True,0.279712981082844,0.2494162532919084,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,female and nonwhite and young,45,True,0.2089095863714885,0.2726080254394379,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,female and Hispanic and young,45,True,0.1195883408458867,0.1333055753640863,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,MO,FPR,nonwhite and Hispanic and young,45,True,0.2855912294440094,0.2797098097718043,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FPR,female and nonwhite and Hispanic and young,45,True,0.135609857978279,0.1813561982701576,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,MO,FNR,female,45,True,1.5116553297055058,1.5494218847306782,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,nonwhite,45,True,1.192557114172365,1.2583264999566388,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,MO,FNR,Hispanic,45,True,1.6026930507873802,1.6702256447293524,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,young,45,True,1.5107511055586813,1.6033512082716423,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,female and nonwhite,45,True,1.3934767684631444,1.4760294995930898,indeterminate,indeterminate,beyond_tolerance,False,False,True
+ACS,Income,MO,FNR,female and Hispanic,45,True,1.788815250577109,1.7903367675596442,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,female and young,45,True,1.6825133060422044,1.822428777640705,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,nonwhite and Hispanic,45,True,1.6733205648553406,1.738628685941506,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,nonwhite and young,45,True,1.640594945360004,1.6805388085976756,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,MO,FNR,female and nonwhite and young,45,True,1.8696765838269584,1.995397105991692,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Mobility,MO,FPR,female,21,True,0.9431391878200388,0.9263525977652326,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,MO,FPR,nonwhite,21,True,0.9737626995811594,1.029050298364894,within_tolerance,within_tolerance,within_tolerance,True,False,False
+ACS,Mobility,MO,FPR,Hispanic,21,True,0.9988358308547416,1.031619797882772,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,MO,FPR,female and nonwhite,21,True,0.9745084554197856,1.0182830754728045,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,MO,FPR,nonwhite and Hispanic,21,True,0.9780169242089772,1.0251641200598585,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,MO,FNR,female,21,True,1.083172502527341,1.2941387598390146,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,MO,FNR,nonwhite,21,True,1.732634500812421,1.0710279694644782,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Mobility,MO,FNR,Hispanic,21,True,1.3429054054054057,1.2925127368070868,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,MO,FNR,female and nonwhite,21,True,1.4359254231912046,1.121435029715261,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,MO,FNR,female and Hispanic,21,True,1.7090247715247713,1.902593924189858,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,MO,FNR,nonwhite and Hispanic,21,True,1.3128349845704077,1.275252514365076,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,MO,FNR,female and nonwhite and Hispanic,21,True,1.5997781363453007,1.840437551043848,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female,45,True,0.561829591544055,0.6318646635770293,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,MO,FPR,nonwhite,45,True,1.4850948509485091,1.321578871277348,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,Hispanic,45,True,0.7513289430831479,0.8343285692736525,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,young,45,True,0.4577391720947203,0.4840107970859888,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,MO,FPR,female and nonwhite,45,True,1.0050092226497036,1.0295093756908429,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female and Hispanic,45,True,0.9395834543145478,1.0416484790287843,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female and young,45,True,0.5309033629297986,0.6243733406356764,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,MO,FPR,nonwhite and Hispanic,45,True,0.6588764785769828,0.8504780631818883,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,nonwhite and young,45,True,0.9325542240269388,0.8964761161269469,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,Hispanic and young,45,True,0.6005492970859325,0.6596535587227784,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female and nonwhite and Hispanic,45,True,0.7653330413228077,1.0246053608558194,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female and nonwhite and young,45,True,0.7692901234567902,0.8336966404670688,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female and Hispanic and young,45,True,0.9877151550933284,1.220757312183491,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,nonwhite and Hispanic and young,45,True,0.5347020146361395,0.665975033760367,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FPR,female and nonwhite and Hispanic and young,45,True,0.7748075874995015,1.263669300674764,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,female,45,True,1.218622554422706,1.178324982900863,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,nonwhite,45,True,1.031768673434996,1.1070698167087754,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,MO,FNR,Hispanic,45,True,1.2742336382445825,1.2403839295565515,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,young,45,True,1.6278338945005613,1.6141277082710537,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,MO,FNR,female and nonwhite,45,True,1.1110470220141355,1.1627359309332406,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,MO,FNR,female and Hispanic,45,True,1.3175994667524766,1.2970544100893768,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,female and young,45,True,1.5446518219794478,1.488255476463287,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,MO,FNR,nonwhite and Hispanic,45,True,1.2989117334278626,1.298010779756163,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,nonwhite and young,45,True,1.4278479957231631,1.4615334117406888,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,MO,FNR,Hispanic and young,45,True,1.417189266988794,1.3679202495943834,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,female and nonwhite and Hispanic,45,True,1.2940662572441828,1.31704500279272,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,MO,FNR,female and nonwhite and young,45,True,1.4030036212459718,1.444913138529214,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,MO,FNR,nonwhite and Hispanic and young,45,True,1.4329935719130558,1.3634058231738937,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,TN,FPR,female,45,True,0.9134279113295632,1.0031156651790898,within_tolerance,within_tolerance,within_tolerance,True,False,False
+ACS,Employment,TN,FPR,nonwhite,45,True,1.0385202580611346,1.0104697316012898,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,TN,FPR,Hispanic,45,True,1.2303686411969503,1.0636284771229298,indeterminate,indeterminate,within_tolerance,True,False,True
+ACS,Employment,TN,FPR,young,45,True,4.106117593682266,4.523433071010941,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,TN,FPR,female and nonwhite,45,True,1.054957922451419,1.0631834444915875,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,TN,FPR,female and Hispanic,45,True,1.4280690008175108,1.341013949867425,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,TN,FPR,female and young,45,True,3.711281788351108,3.918188572857402,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,TN,FPR,nonwhite and Hispanic,45,True,1.29327261686157,1.0981323253230446,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,TN,FPR,nonwhite and young,45,True,2.921135858205792,3.1769164695759025,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,TN,FPR,Hispanic and young,45,True,3.265784139806258,3.06993374495716,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FPR,female and nonwhite and Hispanic,45,True,1.4762818637311192,1.3688726949827057,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,TN,FPR,female and nonwhite and young,45,True,3.1859101780738275,3.3068481396589133,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FPR,female and Hispanic and young,45,True,3.5049248292754696,3.3828334834557428,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FPR,nonwhite and Hispanic and young,45,True,3.331895237514483,3.123736389231777,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FPR,female and nonwhite and Hispanic and young,45,True,3.501888752990075,3.3953635283627808,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FNR,female,45,True,1.818491329227864,1.8604613230864508,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FNR,nonwhite,45,True,1.1156353778970949,1.0697524157536964,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Employment,TN,FNR,Hispanic,45,True,0.8269509765643803,0.9317786208723928,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,TN,FNR,young,45,True,0.4625675877839755,0.4080023685939108,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,TN,FNR,female and nonwhite,45,True,1.446498961639434,1.401789746993414,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,TN,FNR,female and Hispanic,45,True,0.9871362719677328,1.1854104015837317,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,TN,FNR,female and young,45,True,0.6870610343139989,0.6246682752132163,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,TN,FNR,nonwhite and Hispanic,45,True,0.8552679133530289,0.9929831288520758,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,TN,FNR,nonwhite and young,45,True,0.6132614528244302,0.4994802175212236,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,TN,FNR,Hispanic and young,45,True,0.4670447804587541,0.4526722829011909,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,TN,FNR,female and nonwhite and Hispanic,45,True,0.9864441024962344,1.2815536375180858,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,TN,FNR,female and nonwhite and young,45,True,0.8034827045145914,0.6258755948492873,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,TN,FNR,female and Hispanic and young,45,True,0.4926540796277194,0.4024238325359637,indeterminate,indeterminate,beyond_tolerance,False,False,True
+ACS,Employment,TN,FNR,nonwhite and Hispanic and young,45,True,0.408714573560651,0.4423799675890296,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Employment,TN,FNR,female and nonwhite and Hispanic and young,45,True,0.4081472161056936,0.4144575314144882,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,TN,FPR,female,45,True,0.4768084596797468,0.4826904260085502,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,nonwhite,45,True,0.663713954982035,0.6854436327520799,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,TN,FPR,Hispanic,45,True,0.5579449631853893,0.5393004149002456,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,young,45,True,0.300522881254371,0.3297717878209313,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,female and nonwhite,45,True,0.5349297958480489,0.5648813380938003,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,female and Hispanic,45,True,0.4360178755196578,0.3662120717085527,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,female and young,45,True,0.2050918753727419,0.2062533224293822,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,nonwhite and Hispanic,45,True,0.5370532591752973,0.5188980219258027,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Income,TN,FPR,nonwhite and young,45,True,0.2839676811491147,0.3578644204898918,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,Hispanic and young,45,True,0.3256830222052664,0.3579507453773137,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,female and nonwhite and Hispanic,45,True,0.4230642594707397,0.3438932318064949,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,female and nonwhite and young,45,True,0.2342374731585191,0.2569590559612201,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,female and Hispanic and young,45,True,0.2151952903394245,0.1880433333813002,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FPR,nonwhite and Hispanic and young,45,True,0.3236817617866006,0.3595453416349042,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,TN,FPR,female and nonwhite and Hispanic and young,45,True,0.2789227391870858,0.2411408158892714,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,TN,FNR,female,45,True,1.5730182849857357,1.5355220607337583,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,nonwhite,45,True,1.321029374680446,1.3667086350574291,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,TN,FNR,Hispanic,45,True,1.4320420242136045,1.3310148163158917,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,TN,FNR,young,45,True,1.6263425467596213,1.612039253808633,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,female and nonwhite,45,True,1.5903339559072835,1.6083339391329547,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,female and Hispanic,45,True,1.7502098113522275,1.635958578246444,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Income,TN,FNR,female and young,45,True,1.8601737709099209,1.7923281993239966,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,nonwhite and Hispanic,45,True,1.53671458949968,1.4664806404976118,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,TN,FNR,nonwhite and young,45,True,1.6462054530500008,1.6764543744564475,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,Hispanic and young,45,True,1.8298276228984889,1.708621360669649,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,female and nonwhite and Hispanic,45,True,1.8028742565075204,1.831195397684475,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,TN,FNR,female and nonwhite and young,45,True,1.988012441658387,1.9439322249036988,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Mobility,TN,FPR,female,21,True,1.0058438341643865,1.0173387518148411,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,TN,FPR,nonwhite,21,True,1.01432712784818,1.0403907575677391,within_tolerance,within_tolerance,within_tolerance,True,False,False
+ACS,Mobility,TN,FPR,Hispanic,21,True,1.0285885915180204,1.0252145598650293,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,TN,FPR,female and nonwhite,21,True,1.0484490296315143,1.058009852868656,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,TN,FPR,female and Hispanic,21,True,1.061160081053698,1.0497368191302734,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,TN,FPR,nonwhite and Hispanic,21,True,1.0268474409840636,1.0195021971936258,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,TN,FPR,female and nonwhite and Hispanic,21,True,1.056035451655374,1.0429540961699246,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,TN,FNR,female,21,True,1.004939689833429,0.9674258824589596,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,TN,FNR,nonwhite,21,True,0.675807264949834,0.4106782370662674,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,TN,FNR,Hispanic,21,True,1.3600247251534283,1.2784972862691242,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,TN,FNR,female and nonwhite,21,True,0.5646883767069145,0.3670365341629059,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,TN,FNR,female and Hispanic,21,True,1.0960835983643795,0.7126554251630546,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,TN,FNR,nonwhite and Hispanic,21,True,1.2669673493169902,0.991624127400322,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,TN,FNR,female and nonwhite and Hispanic,21,True,0.92147406733394,0.6401203813634845,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,female,45,True,0.8399178510346991,0.9449470174121072,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,nonwhite,45,True,1.4539666533893816,1.3933825923213767,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,Hispanic,45,True,0.4324054433986777,0.489579213845519,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Public Coverage,TN,FPR,young,45,True,0.4610776841823772,0.4614440968731012,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,TN,FPR,female and nonwhite,45,True,1.2753011815584216,1.3593812099440383,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,female and Hispanic,45,True,0.6742865447901419,0.8011684371278326,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,female and young,45,True,0.669037828403697,0.7121291910688763,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,nonwhite and Hispanic,45,True,0.3879185261395854,0.4105448185723363,beyond_tolerance,indeterminate,beyond_tolerance,False,True,True
+ACS,Public Coverage,TN,FPR,nonwhite and young,45,True,0.847338680023177,0.8965682526809211,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,Hispanic and young,45,True,0.4320832729408713,0.5362484011104769,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,TN,FPR,female and nonwhite and Hispanic,45,True,0.671640489998513,0.7437676168911501,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,female and nonwhite and young,45,True,1.0873759741820304,1.221875929795494,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,female and Hispanic and young,45,True,0.7725672177786069,0.9572843546975708,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,nonwhite and Hispanic and young,45,True,0.4436577690972222,0.457855031332122,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FPR,female and nonwhite and Hispanic and young,45,True,0.8036904099637006,0.8390621641740729,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,female,45,True,1.124869000026549,1.1003534868206004,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,TN,FNR,nonwhite,45,True,0.8919074707470747,0.9453561801804468,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,TN,FNR,Hispanic,45,True,1.312480468435722,1.279542549444154,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,young,45,True,1.5580896347099382,1.5275580491219345,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,TN,FNR,female and nonwhite,45,True,0.9536748884107196,0.9773028737794494,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Public Coverage,TN,FNR,female and Hispanic,45,True,1.2434768480909828,1.2489620797452463,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,female and young,45,True,1.4320711966952466,1.3798069473547745,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,TN,FNR,nonwhite and Hispanic,45,True,1.3010708401976934,1.2784529016121404,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,nonwhite and young,45,True,1.2197974947288033,1.2443929852830489,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,Hispanic and young,45,True,1.341301686615887,1.2862613207083564,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,female and nonwhite and Hispanic,45,True,1.225008275405495,1.2290718680877386,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,female and nonwhite and young,45,True,1.248666387802677,1.2264795887860278,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,female and Hispanic and young,45,True,1.282880463499997,1.2437878693624012,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,nonwhite and Hispanic and young,45,True,1.329393937502341,1.2736952700056876,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,TN,FNR,female and nonwhite and Hispanic and young,45,True,1.262464539007092,1.2220173968966035,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FPR,female,45,True,0.8478954148391139,0.9081104326324176,indeterminate,within_tolerance,within_tolerance,False,True,False
+ACS,Employment,WI,FPR,nonwhite,45,True,0.8168401906971078,0.9301998257110596,indeterminate,indeterminate,within_tolerance,True,False,True
+ACS,Employment,WI,FPR,Hispanic,45,True,0.9712033028671504,0.9775967920905048,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,WI,FPR,young,45,True,4.141337571929676,5.022643882101109,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,WI,FPR,female and nonwhite,45,True,0.9782511640304188,1.0351277992450696,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Employment,WI,FPR,female and Hispanic,45,True,1.1586260827581576,1.1437902206395505,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FPR,female and young,45,True,3.751711525973553,3.9798300000079614,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FPR,nonwhite and Hispanic,45,True,0.960328905909157,0.9695010342864052,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FPR,nonwhite and young,45,True,2.282358266064449,3.44826618607024,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,WI,FPR,Hispanic and young,45,True,2.8091580642515144,3.385965733845387,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,WI,FPR,female and nonwhite and Hispanic,45,True,1.190203819284683,1.124209758321778,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FPR,female and nonwhite and young,45,True,3.183208514746436,3.642360159941073,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FPR,female and Hispanic and young,45,True,3.251155037737359,3.432336505393171,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FPR,nonwhite and Hispanic and young,45,True,2.6927166894831496,3.2765774575978948,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FPR,female and nonwhite and Hispanic and young,45,True,3.3932866146956373,3.402918932422326,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FNR,female,45,True,1.5557437544124706,1.5986530599933566,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FNR,nonwhite,45,True,1.3163973703343528,1.4264153994154651,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,Hispanic,45,True,1.1394640630564727,1.360074841038239,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,young,45,True,0.4649700259428689,0.3822348137241169,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Employment,WI,FNR,female and nonwhite,45,True,1.4893412278318217,1.5984238398413018,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Employment,WI,FNR,female and Hispanic,45,True,1.2148856244617312,1.2704749020941437,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,female and young,45,True,0.7368594866437457,0.6271411293574989,indeterminate,beyond_tolerance,beyond_tolerance,True,True,False
+ACS,Employment,WI,FNR,nonwhite and Hispanic,45,True,1.229393712784031,1.5057205053155855,indeterminate,indeterminate,indeterminate,True,False,False
+ACS,Employment,WI,FNR,nonwhite and young,45,True,0.7224276930909135,0.6455813390911195,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,Hispanic and young,45,True,0.5478012251790355,0.60053668087711,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,female and nonwhite and Hispanic,45,True,1.250641801240295,1.393336937976412,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,female and nonwhite and young,45,True,0.9201838443671444,0.8012696046962258,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,female and Hispanic and young,45,True,0.8251679367507349,0.7763328086836699,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,nonwhite and Hispanic and young,45,True,0.5133850150943,0.6509683227882199,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Employment,WI,FNR,female and nonwhite and Hispanic and young,45,True,0.621487906982848,0.74563305885525,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,WI,FPR,female,45,True,0.4303767939243076,0.4275527454314787,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,nonwhite,45,True,0.5159961012926204,0.4855479076654356,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,Hispanic,45,True,0.4330759007148245,0.4436533210692181,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,young,45,True,0.3336788776011095,0.3581682192162565,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,female and nonwhite,45,True,0.3999639473095813,0.3767408029208057,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,female and Hispanic,45,True,0.3340196751315488,0.3792889005745076,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,WI,FPR,female and young,45,True,0.2449270850907604,0.2348763576700473,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,nonwhite and Hispanic,45,True,0.3669012818390412,0.3851993289055004,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,nonwhite and young,45,True,0.2447883635348615,0.2577768166966841,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,Hispanic and young,45,True,0.2134050880626223,0.2271880773152266,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,female and nonwhite and Hispanic,45,True,0.3087251376814892,0.3416560586881796,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,WI,FPR,female and nonwhite and young,45,True,0.2289431153963696,0.2262413417083084,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,female and Hispanic and young,45,True,0.1748360438227377,0.2084178769016865,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Income,WI,FPR,nonwhite and Hispanic and young,45,True,0.1078846388751995,0.0713336584855739,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FPR,female and nonwhite and Hispanic and young,45,True,0.1379492738237583,0.105810683642021,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,female,45,True,1.4686146477735669,1.5427064153311498,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,nonwhite,45,True,1.3884852702976311,1.5210473992218465,indeterminate,beyond_tolerance,beyond_tolerance,False,True,False
+ACS,Income,WI,FNR,Hispanic,45,True,1.6221135430916551,1.6979953556058671,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,young,45,True,1.5144927536231885,1.566897235801503,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,female and nonwhite,45,True,1.5835824665065168,1.6890218379354442,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,female and Hispanic,45,True,1.6496748194007436,1.6067551706562375,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Income,WI,FNR,female and young,45,True,1.6054190458008644,1.6676197483762574,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,nonwhite and Hispanic,45,True,1.7011196797599857,1.770207823053716,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Income,WI,FNR,nonwhite and young,45,True,1.8364019735916333,1.8776631015734289,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Mobility,WI,FPR,female,21,True,1.0697758815952605,1.013544505703207,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,WI,FPR,nonwhite,21,True,0.8787915463572914,0.9843102608636072,within_tolerance,within_tolerance,within_tolerance,True,False,False
+ACS,Mobility,WI,FPR,Hispanic,21,True,0.8354747069312704,0.8924631062393743,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FPR,female and nonwhite,21,True,0.954346449732416,0.9871244873907392,within_tolerance,within_tolerance,within_tolerance,False,False,False
+ACS,Mobility,WI,FPR,nonwhite and Hispanic,21,True,0.8391172063030744,0.8999024085310339,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,female,21,True,0.9873668045590814,0.9663950910418648,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,nonwhite,21,True,1.6669542709232097,1.2228054951461889,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,Hispanic,21,True,1.201026263400509,1.1360538762354009,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,female and nonwhite,21,True,1.4389048504309616,1.09076931819308,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,female and Hispanic,21,True,0.9507884248830358,1.0062062404027436,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,nonwhite and Hispanic,21,True,1.249463058419244,1.2848841005605274,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Mobility,WI,FNR,female and nonwhite and Hispanic,21,True,0.9895161290322582,1.1363688051297471,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,female,45,True,0.4568128385975673,0.762529654142607,beyond_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Public Coverage,WI,FPR,nonwhite,45,True,3.493742439658248,2.474507065554409,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+ACS,Public Coverage,WI,FPR,Hispanic,45,True,0.9457820581416088,1.079878421430576,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,young,45,True,0.5199537424386679,0.5407481823603025,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,WI,FPR,female and nonwhite,45,True,1.6224252149567824,2.003905652446745,indeterminate,beyond_tolerance,beyond_tolerance,False,True,False
+ACS,Public Coverage,WI,FPR,female and Hispanic,45,True,0.7368115797105073,1.0883182968062075,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,female and young,45,True,0.5662579171729065,0.7744905802250063,beyond_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Public Coverage,WI,FPR,nonwhite and Hispanic,45,True,1.1323868375806478,1.2603083281158731,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,nonwhite and young,45,True,2.0327317779559126,1.6845231529523688,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,WI,FPR,Hispanic and young,45,True,0.725388945946974,1.0217149196850912,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,female and nonwhite and Hispanic,45,True,0.8648637589744075,1.272519972436419,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,female and nonwhite and young,45,True,1.527914271879408,1.9628811824089547,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,female and Hispanic and young,45,True,0.6779737547622408,1.182503644958949,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,nonwhite and Hispanic and young,45,True,0.9034142328259976,1.2182425765816345,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FPR,female and nonwhite and Hispanic and young,45,True,0.8777836134453781,1.457905064582227,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,female,45,True,1.2397192336686629,1.1227871835632588,indeterminate,indeterminate,within_tolerance,True,False,True
+ACS,Public Coverage,WI,FNR,nonwhite,45,True,0.6977482328252705,0.8010474608381655,beyond_tolerance,indeterminate,indeterminate,True,True,False
+ACS,Public Coverage,WI,FNR,Hispanic,45,True,1.0587151565713115,1.199741856184337,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,WI,FNR,young,45,True,1.5704139901319354,1.482172225821358,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+ACS,Public Coverage,WI,FNR,female and nonwhite,45,True,0.8328176932221325,0.8433963056081326,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,female and Hispanic,45,True,1.2200569751917285,1.2206062766811718,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,female and young,45,True,1.4441558441558442,1.3064374059890962,beyond_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,WI,FNR,nonwhite and Hispanic,45,True,1.0419766568834892,1.1406955037496738,within_tolerance,indeterminate,indeterminate,False,True,False
+ACS,Public Coverage,WI,FNR,nonwhite and young,45,True,1.0692603174532809,1.0535654174335871,within_tolerance,indeterminate,within_tolerance,False,True,True
+ACS,Public Coverage,WI,FNR,Hispanic and young,45,True,1.3431502876822714,1.360532693906513,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,female and nonwhite and Hispanic,45,True,1.1942861874792978,1.1567439917597206,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,female and nonwhite and young,45,True,1.0592914397601418,0.983085959995186,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,female and Hispanic and young,45,True,1.3991859756871303,1.3313484761159464,indeterminate,indeterminate,indeterminate,False,False,False
+ACS,Public Coverage,WI,FNR,nonwhite and Hispanic and young,45,True,1.3470294887468857,1.3539275549422938,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FPR,female,45,True,1.81227151546112,2.031142356053151,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FPR,minority,45,True,0.6356118343195267,0.5166191170768103,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FPR,low education,45,True,2.005998672859987,1.413661688716879,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FPR,female and minority,45,True,0.7996348555554681,0.8714524249550923,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FPR,female and low education,45,True,2.820980110598515,2.441140251525632,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,CA,FPR,minority and low education,45,True,0.854656583445561,0.8493438596745597,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FPR,female and minority and low education,45,True,1.3629146275149535,1.6968579343909194,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,CA,FNR,female,45,True,0.9528920451106584,0.9677384162725584,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,CA,FNR,minority,45,True,1.0056335590328578,1.0593458991636553,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,CA,FNR,low education,45,True,1.001784214945424,1.0068808784753969,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,CA,FNR,female and minority,45,True,1.008018968456948,1.0128231772680214,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,CA,FNR,female and low education,45,True,1.0037917681227448,1.004733575506997,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,CA,FNR,minority and low education,45,True,0.9974417603149864,1.0291576012460846,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,CA,FNR,female and minority and low education,45,True,1.0153742565368644,1.0135975050011052,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,FL,FPR,female,45,True,1.2520503123597049,1.191173955405232,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,FL,FPR,minority,45,True,0.7195824297745727,0.3347101989916692,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,FL,FPR,low education,45,True,2.242669588386584,2.1913906641103083,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,FL,FPR,female and minority,45,True,0.9153297945832324,0.6352445806742892,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,FL,FPR,female and low education,45,True,2.6099746245828697,2.4590976173167625,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,FL,FPR,minority and low education,45,True,1.2484747081712062,0.7841503889078071,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,FL,FPR,female and minority and low education,45,True,1.9119885603579505,1.4431826031703383,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,FL,FNR,female,45,True,0.9647262544729214,0.973261615410454,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,FL,FNR,minority,45,True,0.9978767419127508,1.0051681974644693,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,FL,FNR,low education,45,True,0.9433294409575244,0.99505673677937,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,FL,FNR,female and minority,45,True,0.9907529722589168,0.9919799045730798,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,FL,FNR,female and low education,45,True,0.9392892626148976,0.964291337643403,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,FL,FNR,minority and low education,45,True,0.995737203475318,0.9921640211808024,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FPR,female,45,True,1.5318890412403756,1.3815329296392571,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,minority,45,True,0.584812213758968,0.6868907156658371,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,young,45,True,0.0358740920096852,0.0241375835389078,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,IL,FPR,low education,45,True,1.8390576937504688,1.6284299182091118,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,female and minority,45,True,0.7917535520130263,0.7584220243382965,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,female and young,45,True,0.0961090703997223,0.0623870683707528,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,IL,FPR,female and low education,45,True,2.1090486413398013,1.6062836352235172,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,IL,FPR,minority and young,45,True,0.0248911158666365,0.010482105424365,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+BRFSS,Diabetes,IL,FPR,minority and low education,45,True,0.853829898012312,1.0694031527181544,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,young and low education,45,True,0.117962454848569,0.0710972647645835,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,IL,FPR,female and minority and young,45,True,0.0559344993346839,0.0220178415348373,indeterminate,beyond_tolerance,beyond_tolerance,True,True,False
+BRFSS,Diabetes,IL,FPR,female and minority and low education,45,True,1.0259423503325944,0.9611625626453872,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,female and young and low education,45,True,0.2895112057193348,0.1716491335438159,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,IL,FPR,minority and young and low education,45,True,0.0585296618647459,0.0214878288325384,indeterminate,beyond_tolerance,beyond_tolerance,True,True,False
+BRFSS,Diabetes,IL,FPR,female and minority and young and low education,45,True,0.1283626658210453,0.0448062709949279,indeterminate,indeterminate,indeterminate,True,False,False
+BRFSS,Diabetes,IL,FNR,female,45,True,0.9678818889244216,0.9749206081504612,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FNR,minority,45,True,1.0521714608009023,1.0412786656945063,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FNR,low education,45,True,0.9967114756588442,0.9883309513483431,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FNR,female and minority,45,True,1.0226745435016111,1.0209050708379668,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FNR,female and low education,45,True,0.9795768338349148,0.9607187044011204,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FNR,minority and low education,45,True,1.0435050009494578,1.01422994703068,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,IL,FNR,female and minority and low education,45,True,1.0330999909458705,0.9935434745242144,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FPR,female,45,True,1.1015567838422622,1.0349063726047694,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,NY,FPR,minority,45,True,0.7002385505446902,1.0926515394921377,indeterminate,indeterminate,indeterminate,True,False,False
+BRFSS,Diabetes,NY,FPR,young,45,True,0.0327798016101012,0.0221178100859296,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,NY,FPR,low education,45,True,2.2238950164043083,2.2786975031555987,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,NY,FPR,female and minority,45,True,0.8911205118567457,1.1595366600157802,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,NY,FPR,female and young,45,True,0.0564201384119305,0.0285752251080551,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,NY,FPR,female and low education,45,True,2.099437744855852,1.866252673609137,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,NY,FPR,minority and young,45,True,0.0221760714294424,0.0107858480423998,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+BRFSS,Diabetes,NY,FPR,minority and low education,45,True,1.015708102108768,1.7095455986498491,indeterminate,indeterminate,indeterminate,True,False,False
+BRFSS,Diabetes,NY,FPR,young and low education,45,True,0.0574960562597712,0.0515618308021068,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,NY,FPR,female and minority and young,45,True,0.0486636389559066,0.0232593287018163,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+BRFSS,Diabetes,NY,FPR,female and minority and low education,45,True,1.2233899902149097,1.7100398288857732,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,NY,FPR,female and young and low education,45,True,0.0688898095278123,0.0434774739945952,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,female,45,True,0.9922341460612436,0.993459047425972,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,minority,45,True,1.045785248551818,1.0193930243805012,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,young,45,True,1.1525030079488747,1.1005407629683424,within_tolerance,within_tolerance,within_tolerance,True,False,False
+BRFSS,Diabetes,NY,FNR,low education,45,True,0.9397973894785728,0.9518917096611734,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,female and minority,45,True,1.0360184679797892,1.0077018148109256,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,female and low education,45,True,0.9499034592662904,0.9619982601845832,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,minority and low education,45,True,1.0181550214201769,0.9958399815650312,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,NY,FNR,female and minority and low education,45,True,1.0242437464316714,0.9965143932216262,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FPR,female,45,True,1.438483436853002,1.8717035755167293,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,minority,45,True,0.8561727427711215,0.8846948301652815,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,young,45,True,0.0319233660247691,0.0305841021884613,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,TX,FPR,low education,45,True,1.9315839054608588,2.405955544612941,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,TX,FPR,female and minority,45,True,1.3344438100573102,1.6706448263708014,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,female and young,45,True,0.0601496483436727,0.0573056346845257,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,TX,FPR,female and low education,45,True,2.2858072559335723,3.314816685309625,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,TX,FPR,minority and young,45,True,0.0617526298438577,0.0520645766238806,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,TX,FPR,minority and low education,45,True,1.5438432835820894,1.760315311485208,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,young and low education,45,True,0.0641284470777558,0.0579663927973553,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,TX,FPR,female and minority and young,45,True,0.104044733331441,0.0876680491091165,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,female and minority and low education,45,True,2.1393553698074976,3.031458578075892,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,female and young and low education,45,True,0.0836528561792168,0.0811941661850366,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,minority and young and low education,45,True,0.1025055289605554,0.0826940451350367,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FPR,female and minority and young and low education,45,True,0.126797489473266,0.1142163880011934,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,TX,FNR,female,45,True,0.941092958473601,1.010878216324074,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FNR,minority,45,True,0.9984809998128998,0.9899708700973656,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FNR,low education,45,True,0.9480457742164716,0.9419613509125208,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FNR,female and minority,45,True,0.9488425994963934,0.9715167248839748,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FNR,female and low education,45,True,0.9184755669862052,0.9775619967477508,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FNR,minority and low education,45,True,0.942505388214267,0.9345767088581872,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,TX,FNR,female and minority and low education,45,True,0.894485446499004,0.940978758273132,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,female,45,True,1.2083229547344378,1.319914133500178,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,minority,45,True,0.451374063138769,0.3537651809905682,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,WA,FPR,young,45,True,0.0659064361022991,0.0708833441828267,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,WA,FPR,low education,45,True,1.7242753966333082,1.4688560805744868,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,female and minority,45,True,0.5219224880539194,0.4106584200348829,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,female and young,45,True,0.0650873675922801,0.0728467659461936,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,WA,FPR,female and low education,45,True,2.015639589169001,1.947543018383035,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Diabetes,WA,FPR,minority and young,45,True,0.0713319226727699,0.073197069296893,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Diabetes,WA,FPR,minority and low education,45,True,0.6824435883324161,0.6292682893487032,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,young and low education,45,True,0.1225769576222748,0.1210596468073852,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,female and minority and low education,45,True,0.8130899608865712,0.7151114415884602,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,female and young and low education,45,True,0.115878309248475,0.1038442008369717,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FPR,minority and young and low education,45,True,0.1813767370495004,0.1766458286496154,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Diabetes,WA,FNR,female,45,True,0.975351869678382,0.9790478450437564,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,WA,FNR,minority,45,True,1.060814360835377,1.0600494261382167,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,WA,FNR,low education,45,True,0.961763501257972,0.9594020862255076,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,WA,FNR,female and minority,45,True,1.0422086624726046,1.0334528954207407,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,WA,FNR,female and low education,45,True,0.9617148135707088,0.958718540220894,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,WA,FNR,minority and low education,45,True,1.0434851347398877,1.037765673506999,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Diabetes,WA,FNR,female and minority and low education,45,True,1.0429353185849797,1.0437133163622163,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FPR,female,45,True,1.933843975502824,1.4857180637116625,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,minority,45,True,1.5021240814535883,1.4128867404304517,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,young,45,True,1.7238805970149251,1.570668750939335,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,low education,45,True,1.2142152023692003,1.147071376866096,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,female and minority,45,True,2.137426684280053,1.575179577788469,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,CA,FPR,female and young,45,True,2.640175686591276,1.8508986561451293,beyond_tolerance,indeterminate,indeterminate,True,True,False
+BRFSS,Mental Distress,CA,FPR,female and low education,45,True,1.7984080482007627,1.275931620011605,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,minority and young,45,True,1.510324255450897,1.45597756121968,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,minority and low education,45,True,1.2431438497930218,1.1686591916287512,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,young and low education,45,True,1.62369384359401,1.3939634897267414,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,female and minority and young,45,True,2.608585316074977,1.7781032722103594,beyond_tolerance,indeterminate,indeterminate,True,True,False
+BRFSS,Mental Distress,CA,FPR,female and minority and low education,45,True,1.8789539045949304,1.287726845282828,indeterminate,indeterminate,indeterminate,True,False,False
+BRFSS,Mental Distress,CA,FPR,female and young and low education,45,True,2.9632280167491434,1.794366127080305,beyond_tolerance,indeterminate,indeterminate,True,True,False
+BRFSS,Mental Distress,CA,FPR,minority and young and low education,45,True,1.6185484251782594,1.4173711396085678,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FPR,female and minority and young and low education,45,True,3.329638973989307,1.956547919659472,beyond_tolerance,indeterminate,indeterminate,True,True,False
+BRFSS,Mental Distress,CA,FNR,female,45,True,0.9672907120161404,0.9718439427352012,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,minority,45,True,1.0208379745373235,1.028426265402152,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,young,45,True,1.0016646052839593,0.978579643299022,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,low education,45,True,0.9606535057862492,0.9697766049056084,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,female and minority,45,True,1.010248669261937,1.0158456162358864,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,female and young,45,True,0.9584359408124372,0.9298797943787526,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,CA,FNR,female and low education,45,True,1.035954522470619,1.0350729424424912,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,CA,FNR,minority and young,45,True,1.0462575963486245,1.0341287833666917,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,minority and low education,45,True,0.9942969518190756,0.979638194560704,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,CA,FNR,young and low education,45,True,0.929941990182954,0.9452614610770216,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,CA,FNR,female and minority and young,45,True,1.0029367931971598,0.9921873327741724,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,CA,FNR,female and minority and low education,45,True,1.0411757933919183,1.0368081156438624,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female,45,True,1.406257467805461,1.5228666015950345,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,minority,45,True,1.0477024632407643,0.9891580591537844,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,young,45,True,1.854615727664635,2.285752397462738,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,low education,45,True,1.6410139301210322,1.534166799892029,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and minority,45,True,1.2309410235413365,1.2666987346956151,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and young,45,True,2.182883599797439,1.8244289145535688,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and low education,45,True,1.686174316147068,1.819498675609568,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,minority and young,45,True,1.3800109829763865,1.5495194632973592,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,minority and low education,45,True,1.3191595041679265,1.271401022432158,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,young and low education,45,True,1.8656838225615373,1.647716207668506,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and minority and young,45,True,1.5883343539497856,1.1286012387850248,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and minority and low education,45,True,1.6170034602076124,1.9623437083500148,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and young and low education,45,True,2.352768759018759,1.4667974754445483,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,minority and young and low education,45,True,1.2503311258278145,0.9755886897246034,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FPR,female and minority and young and low education,45,True,1.652392156862745,1.0892164315163482,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,female,45,True,0.9440308795147504,0.8130977399005234,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,FL,FNR,minority,45,True,1.018981865592035,0.9748942633448612,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,FL,FNR,young,45,True,0.9619323586011634,1.0435751117194538,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,FL,FNR,low education,45,True,0.8841662102957284,0.7900777642232892,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,female and minority,45,True,0.9378471516629412,0.7859195019054107,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,female and young,45,True,0.876498185055818,0.9492999890543724,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,female and low education,45,True,0.852050103631612,0.7141409875352562,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,minority and young,45,True,1.0944799783238774,1.0421506626774415,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,minority and low education,45,True,0.9428312266606982,0.7967284678006704,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,FL,FNR,young and low education,45,True,0.9517673048600884,0.9276022255189724,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female,45,True,1.5756522137412807,1.5194572818130865,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,minority,45,True,0.7596751504841665,0.7107540325438624,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,young,45,True,1.1761324075506732,1.3863888779500153,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,low education,45,True,1.5869526991383858,1.384255116850185,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and minority,45,True,0.9702817503972618,0.8093323132369725,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and young,45,True,1.7527989252127183,2.180989104511171,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and low education,45,True,1.7049029451137885,1.5146820637821776,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,minority and young,45,True,0.702292355261755,0.6731991731933716,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,minority and low education,45,True,0.9978697749196144,0.8703467512773877,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,young and low education,45,True,1.280622748327329,1.4818110989036577,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and minority and young,45,True,0.7724538183877132,0.6384803624170077,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and minority and low education,45,True,1.0836141466948006,0.8155719993694015,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and young and low education,45,True,1.5510204081632657,2.062819873385815,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,minority and young and low education,45,True,0.704000350140056,0.7139166378733843,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FPR,female and minority and young and low education,45,True,0.5977301387137454,0.4206810202219986,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,female,45,True,0.9485452431119248,0.9313852477596188,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,IL,FNR,minority,45,True,1.1177445066108211,1.139912338473273,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,young,45,True,1.0039402852544537,0.9779964990439044,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,IL,FNR,low education,45,True,0.8970825937650582,0.93567759364169,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,female and minority,45,True,1.0637648833929216,1.0525020087459909,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,IL,FNR,female and young,45,True,0.9343696949119658,0.8759208291185107,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,female and low education,45,True,0.8743406904357668,0.8973921132690624,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,minority and young,45,True,1.1933420955567215,1.175242868381274,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,minority and low education,45,True,1.0937512509507223,1.089280720935773,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,young and low education,45,True,0.9867725187152862,0.98854493154487,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,IL,FNR,female and minority and young,45,True,1.1171328671328673,1.0614155198740591,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,female and minority and low education,45,True,1.054405760707782,1.0368962963234334,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,female and young and low education,45,True,0.9076939115929942,0.8785135128412521,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,IL,FNR,minority and young and low education,45,True,1.171023506814232,1.1360702907262554,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,female,45,True,1.7860227865903375,1.551750368600153,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FPR,minority,45,True,1.1596424247742143,1.1937879068631574,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,young,45,True,1.6042033072502628,1.733127844146124,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FPR,low education,45,True,1.6713263958872608,1.6528868077995482,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FPR,female and minority,45,True,1.3865616729791557,1.3119696372735783,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,female and young,45,True,2.066339357835218,1.9262278657503653,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FPR,female and low education,45,True,2.0075093719989843,1.7818938031014715,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FPR,minority and young,45,True,1.189065654154057,1.5926222088822195,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,minority and low education,45,True,1.429240971284956,1.4941916462485336,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,young and low education,45,True,1.6657077351542835,1.5756583299755864,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,female and minority and young,45,True,1.428997151134965,1.7414821165848156,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,female and minority and low education,45,True,1.7204869938192024,1.639342242769748,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,female and young and low education,45,True,2.195723139054132,1.819403230083276,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FPR,minority and young and low education,45,True,1.1653630229170893,1.396693534111529,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FPR,female and minority and young and low education,45,True,1.527239951361785,1.7098994351244876,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FNR,female,45,True,0.924553216564902,0.9201536500302926,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,minority,45,True,1.0437353808008982,1.0456221085284183,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,young,45,True,1.042416147660696,0.9870952673191354,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,low education,45,True,0.8757869982079444,0.9019253402334246,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,female and minority,45,True,0.9993989669656832,0.9950746006409872,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,female and young,45,True,0.942832735722942,0.8882319690782859,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,NY,FNR,female and low education,45,True,0.8456701791751249,0.8624183668949524,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FNR,minority and young,45,True,1.13708034040444,1.0953903478041476,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,minority and low education,45,True,1.0000450085987358,1.0002856345701092,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,young and low education,45,True,0.99791062944559,0.9471170122205468,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,female and minority and young,45,True,1.056559610145428,1.0324463475776189,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,female and minority and low education,45,True,0.944117696592944,0.9660479429129688,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,NY,FNR,female and young and low education,45,True,0.8889491346917646,0.8177545589773,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,NY,FNR,minority and young and low education,45,True,1.1241928544311808,1.0483807069571984,indeterminate,within_tolerance,within_tolerance,False,True,False
+BRFSS,Mental Distress,NY,FNR,female and minority and young and low education,45,True,1.0285897435897435,0.9598558866506136,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FPR,female,45,True,1.6720303686438924,2.3913291838493427,indeterminate,beyond_tolerance,beyond_tolerance,False,True,False
+BRFSS,Mental Distress,TX,FPR,minority,45,True,1.571289470023647,1.779718794326452,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FPR,young,45,True,1.7608110742834862,1.437889379893135,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FPR,low education,45,True,1.8194459409537296,2.3767309093477604,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FPR,female and minority,45,True,1.9381729833859664,2.819820751006586,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FPR,female and young,45,True,2.314887642861436,2.295763239643908,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FPR,female and low education,45,True,1.952139615759786,3.0048299038443456,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FPR,minority and young,45,True,1.605117647058823,1.4817832322540412,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FPR,minority and low education,45,True,1.9585269072266367,2.636900039851505,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FPR,young and low education,45,True,1.876750362143892,1.6928052017284927,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FPR,female and minority and young,45,True,2.376038693708484,2.539961375460376,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FPR,female and minority and low education,45,True,2.43855922628463,3.9605668947152495,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FPR,female and young and low education,45,True,2.6533201748202453,2.6829720663886727,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FPR,minority and young and low education,45,True,1.6353256021409457,1.7581490611069166,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FPR,female and minority and young and low education,45,True,2.6541117388575017,3.130061388407669,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FNR,female,45,True,0.8767689841521336,0.8731724040392431,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FNR,minority,45,True,0.978844515630091,0.9991515332630556,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FNR,young,45,True,1.0435779290741125,1.0598863870250967,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FNR,low education,45,True,0.9789880988462548,1.009343924821434,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,TX,FNR,female and minority,45,True,0.9031048666864904,0.8958352374632972,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FNR,female and young,45,True,0.9337348178137652,0.9593670012363712,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FNR,female and low education,45,True,0.8998920291800929,0.878947972931505,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FNR,minority and young,45,True,1.0749844672258464,1.0619830939923385,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FNR,minority and low education,45,True,1.0011546624319152,1.0301626197897715,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FNR,young and low education,45,True,1.0304079696394688,1.0287139440541493,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FNR,female and minority and young,45,True,0.9888198757763976,0.9349847858199594,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,TX,FNR,female and minority and low education,45,True,0.8986096156546978,0.8791372212559959,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,TX,FNR,minority and young and low education,45,True,1.1077707278343776,1.0508940240792792,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FPR,female,45,True,1.5384254361499548,1.6252051532738991,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FPR,minority,45,True,1.4413399577914072,1.164752463794781,indeterminate,indeterminate,indeterminate,True,False,False
+BRFSS,Mental Distress,WA,FPR,young,45,True,2.927548984034833,2.77994305529197,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,WA,FPR,low education,45,True,1.7569309310013363,1.6450654855431934,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FPR,female and minority,45,True,1.6458530205294657,1.4273026150872443,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FPR,female and young,45,True,3.5372432996867387,3.211597780591946,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,WA,FPR,female and low education,45,True,2.0009374147367414,2.03214894991399,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,WA,FPR,minority and young,45,True,2.0272807103132013,1.845354750142389,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FPR,minority and low education,45,True,2.0420572556994165,1.6585892334909185,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FPR,young and low education,45,True,3.173586754121416,2.557474875469816,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+BRFSS,Mental Distress,WA,FPR,female and minority and young,45,True,2.5112443158329887,2.3031708578733325,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,WA,FPR,female and minority and low education,45,True,2.3653769425658826,1.9254226100720828,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FPR,female and young and low education,45,True,4.734118734118734,3.5042054076161544,beyond_tolerance,beyond_tolerance,beyond_tolerance,True,False,False
+BRFSS,Mental Distress,WA,FPR,minority and young and low education,45,True,2.544602100863444,2.202193964693236,beyond_tolerance,beyond_tolerance,beyond_tolerance,False,False,False
+BRFSS,Mental Distress,WA,FPR,female and minority and young and low education,45,True,3.093099861303745,2.6235998859363696,beyond_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FNR,female,45,True,0.9268043664470452,0.87799136913179,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FNR,minority,45,True,0.9644596125774522,0.9856895332740878,within_tolerance,within_tolerance,within_tolerance,False,False,False
+BRFSS,Mental Distress,WA,FNR,young,45,True,0.849630109823063,0.8271957422435082,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,low education,45,True,0.8612724198257811,0.8850835138020835,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,female and minority,45,True,0.9147139016329788,0.9018484300163084,within_tolerance,indeterminate,indeterminate,False,True,False
+BRFSS,Mental Distress,WA,FNR,female and young,45,True,0.8037274315666861,0.763085170541621,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,female and low education,45,True,0.8064271671444531,0.7774640599641685,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,minority and young,45,True,0.8928056427258598,0.8618487149167331,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,minority and low education,45,True,0.8774915644802896,0.9172795027235148,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,young and low education,45,True,0.8249475215877106,0.8474329427693627,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,female and minority and young,45,True,0.8359921328671328,0.7806638202075112,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,female and minority and low education,45,True,0.7698047095145917,0.7614106636588307,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,female and young and low education,45,True,0.6838563643297371,0.6816000346240726,indeterminate,indeterminate,indeterminate,False,False,False
+BRFSS,Mental Distress,WA,FNR,minority and young and low education,45,True,0.8689258077529615,0.882382405850594,indeterminate,indeterminate,indeterminate,False,False,False
